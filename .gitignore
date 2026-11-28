@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+requisitoriados_db/sync_status.txt
+requisitoriados_db/sync_state.json
