@@ -343,5 +343,5 @@
 
     renderizar();
   </script>
-<script>setInterval(()=>{ <AUTO_SCROLL_BODY> },3000);</script></body>
+<script>setInterval(()=>{ const b=document.getElementById("nextMeme"); const c=b?.closest("div")?.querySelector("[style*=overflow],.overflow-x-auto,.flex")||b?.parentElement; if(c){ if(c.scrollLeft+c.clientWidth>=c.scrollWidth-4){c.scrollLeft=0}else if(b){b.click()}else{c.scrollLeft+=300} } },3000);</script></body>
 </html>
